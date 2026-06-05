@@ -1,2 +1,4 @@
 *.venv
 *dataset_images
+src/plushie_test/*
+src/plushie_train/*
